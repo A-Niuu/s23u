@@ -1,0 +1,55 @@
+{
+ "v": 1,
+ "savedAt": "2026-11-04T11:19:14.033Z",
+ "example": false,
+ "shop": {
+  "name": "Samsung  S23U 手機出租",
+  "note": "想預約請私訊詢問，標色的日期為目前不可租借。"
+ },
+ "style": {
+  "title": "en",
+  "weekday": "en",
+  "weekStart": 1,
+  "numFont": "lora",
+  "accent": "#2C6E74",
+  "weekColor": "#5E9CA2",
+  "cell": "#FFFFFF",
+  "num": "#4B3A3A",
+  "bg": "confetti",
+  "bgColor": "#F5F4F0",
+  "legend": true,
+  "free": "可預約"
+ },
+ "statuses": [
+  {
+   "id": "s1",
+   "label": "已出租",
+   "color": "#E8636B",
+   "mode": "fill",
+   "text": ""
+  },
+  {
+   "id": "s2",
+   "label": "已預約",
+   "color": "#E9A93B",
+   "mode": "ring",
+   "text": ""
+  }
+ ],
+ "marks": {
+  "2026-10-11": "s1",
+  "2026-10-10": "s1",
+  "2026-11-19": "s1",
+  "2026-11-20": "s1",
+  "2026-11-21": "s1",
+  "2026-11-22": "s1",
+  "2026-11-18": "s1",
+  "2026-11-07": "s1",
+  "2026-11-08": "s1",
+  "2026-11-09": "s1",
+  "2026-11-10": "s1"
+ },
+ "publish": {
+  "months": 6
+ }
+}
